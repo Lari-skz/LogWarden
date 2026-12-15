@@ -480,3 +480,6 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+
+# Fișierele de test ale proiectului trebuie urcate pe GitHub
+!sample-logs/*.log
